@@ -1,1 +1,7 @@
 /report
+# Trained ML models
+*.h5
+*.keras
+*.pt
+*.pth
+*.pkl
