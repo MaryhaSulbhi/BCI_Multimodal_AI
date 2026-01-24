@@ -1,4 +1,4 @@
-# 🧠 Brain Computer Interface (BCI) – Multimodal AI
+# 🧠 Brain Computer Interface (BCI) - Multimodal AI
 
 An end-to-end **EEG-based Motor Imagery Classification system** using **Deep Learning (CNN)** and an interactive **Streamlit web application**.
 
@@ -32,7 +32,4 @@ This project demonstrates how brain signals can be processed and classified to p
 
 ---
 
-## 📥 Trained Model Download
-
-Download the trained model from the link below and place it in the project root directory:
 
