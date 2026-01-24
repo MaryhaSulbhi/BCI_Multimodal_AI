@@ -43,3 +43,6 @@ Use case: EEG signal classification for BCI applications
 
 ---
 
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-green)](https://bcimultimodalai-bvc7f2bvxedhk54wtyjkuu.streamlit.app)
+
