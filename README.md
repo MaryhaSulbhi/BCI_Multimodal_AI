@@ -1,4 +1,5 @@
 # 🧠 Brain Computer Interface (BCI) - Multimodal AI
+# 🧠 Brain Computer Interface (BCI) - Multimodal AI
 
 An end-to-end **EEG-based Motor Imagery Classification system** using **Deep Learning (CNN)** and an interactive **Streamlit web application**.
 
