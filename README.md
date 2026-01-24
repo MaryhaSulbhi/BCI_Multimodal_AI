@@ -1,6 +1,4 @@
 # 🧠 Brain Computer Interface (BCI) - Multimodal AI
-# 🧠 Brain Computer Interface (BCI) - Multimodal AI
-
 An end-to-end **EEG-based Motor Imagery Classification system** using **Deep Learning (CNN)** and an interactive **Streamlit web application**.
 
 This project demonstrates how brain signals can be processed and classified to predict human motor intentions such as **Left Hand**, **Right Hand**, and **Foot movement**.
@@ -17,6 +15,18 @@ This project demonstrates how brain signals can be processed and classified to p
 - 🌐 Interactive web interface using Streamlit
 
 ---
+
+# EEG Dataset
+
+This project uses an EEG Motor Imagery dataset to study
+brain–computer interface (BCI) systems.
+
+The dataset contains multi-channel EEG recordings collected
+from human subjects while performing motor imagery tasks
+such as imagining left-hand and right-hand movements.
+
+Source: PhysioNet
+Use case: EEG signal classification for BCI applications
 
 ## 🧪 Model Details
 
