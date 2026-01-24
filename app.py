@@ -400,6 +400,7 @@ from tensorflow.keras.models import load_model
 import time
 import os
 
+
 # ------------------ Page Config ------------------
 st.set_page_config(
     page_title="BCI Multimodal AI",
@@ -579,3 +580,4 @@ else:
 # ------------------ Footer ------------------
 st.divider()
 st.caption("© 2026 | BCI Multimodal AI | Streamlit Deployment")
+
