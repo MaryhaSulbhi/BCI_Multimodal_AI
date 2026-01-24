@@ -581,3 +581,21 @@ else:
 st.divider()
 st.caption("© 2026 | BCI Multimodal AI | Streamlit Deployment")
 
+
+import gdown
+import os
+import streamlit as st
+from tensorflow.keras.models import load_model
+
+MODEL_PATH = "bci_cnn_multimodal.h5"
+GDRIVE_ID = "1YzPowyUnY63ipzrmI-jj1CdgHbQgMwWC"
+
+if not os.path.exists(MODEL_PATH):
+    with st.spinner("📥 Downloading model (first run only)..."):
+        gdown.download(
+            f"https://drive.google.com/uc?id={GDRIVE_ID}",
+            MODEL_PATH,
+            quiet=False
+        )
+
+model = load_model(MODEL_PATH)
